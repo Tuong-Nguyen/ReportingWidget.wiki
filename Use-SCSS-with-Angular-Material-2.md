@@ -25,5 +25,5 @@ Link: https://material.angular.io/guide/theming
 div {
    background-color: mat-color($app-primary)
 }
-Link: https://material.angular.io/guide/theming-your-components
 ```
+Link: https://material.angular.io/guide/theming-your-components
