@@ -138,3 +138,4 @@ export class DashboardDataSource extends DataSource<any> {
   }
 }
 ```
+To know more about [Material-ui Table](https://material.angular.io/components/table/overview)
