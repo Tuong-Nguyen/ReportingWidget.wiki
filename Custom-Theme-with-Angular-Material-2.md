@@ -1,4 +1,4 @@
-### Updating existing projects:
+### Configure project to use SCSS:
 * `ng set defaults.styleExt scss`
 * Update `.angular-cli.json`:
 ```json
@@ -7,6 +7,7 @@
 ]
 ```
 Link: https://stackoverflow.com/questions/36220256/angular2-angular-cli-sass-options
+
 ### Create custom theme:
 * Create color palette in variables.scss
 ```scss
@@ -15,6 +16,7 @@ $app-primary: mat-palette($mat-indigo);
 $app-accent: mat-palette($mat-pink, A200, A100, A400);
 $app-warn: mat-palette($mat-red);
 ```
+
 * Create theme.scss file for defining custom theme
 ```scss
 // Include the common styles for Angular Material.
@@ -35,7 +37,8 @@ $app-theme: mat-light-theme($app-primary, $app-accent, $app-warn);
 ]
 ```
 Link: https://material.angular.io/guide/theming
-### Use SCSS to access variables in Material Design
+
+### Access variables in variables.scss
 * Include `variables.scss`: `@import "variables.scss"`
 * Extract color by using `mat-color` mixin:
 ```scss
@@ -44,3 +47,4 @@ div {
 }
 ```
 Link: https://material.angular.io/guide/theming-your-components
+
